@@ -1,2 +1,4 @@
 # Welcome to the Age-Related-Macular-Degeneration wiki!
-`<iframe src="https://www.linkedin.com/embed/feed/update/urn:li:ugcPost:7496112008678019074" height="1301" width="504" frameborder="0" allowfullscreen="" title="Embedded post"></iframe>`
+
+[2nd_SEM_EL.pdf](https://github.com/user-attachments/files/31257905/2nd_SEM_EL.pdf)
+[Copy of Format for EL poster .pptx.pdf](https://github.com/user-attachments/files/31257906/Copy.of.Format.for.EL.poster.pptx.pdf)
